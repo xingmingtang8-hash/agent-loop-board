@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27 11:38",
+    "updated":  "2026-12-27 11:40",
     "project":  "Pilot Site 试验田",
     "stage":  "work",
     "members":  [
@@ -110,6 +110,14 @@
                         "status":  "running",
                         "progress":  15,
                         "note":  "等报告"
+                    },
+                    {
+                        "id":  "W3",
+                        "task":  "T08",
+                        "title":  "T08 首页 Hero 加一句副标题\r",
+                        "status":  "running",
+                        "progress":  15,
+                        "note":  "已执行，等报告"
                     }
                 ],
     "quota":  [
@@ -137,6 +145,7 @@
               ],
     "save":  "贵的额度只花在 2 处：开工规划 1 次 + 终审 1 次。6 个窗口各改一个文件，打杂全走免费/低价档。",
     "log":  [
+                "Muse 派 T08 首页 Hero 加一句副标题 → 已执行：error: unexpected argument \u0027棣栭〉\u0027 found System.Management.Automation.RemoteException Usage: codex exec [OPTIONS] [PROMPT] codex exec [OPTIONS] \u003cCOMMAND\u003e [ARGS] System.Management.Automation.RemoteExcept…",
                 "Muse 派 T07 首页 Hero 加一句副标题 → 已建单，等执行",
                 {
                     "t":  "11:37",
@@ -173,9 +182,9 @@
             ],
     "queue":  {
                   "cmd":  0,
-                  "ran":  0
+                  "ran":  1
               },
-    "lastCmd":  "",
+    "lastCmd":  "Muse 派 T08 首页 Hero 加一句副标题 → 已执行：error: unexpected argument \u0027棣栭〉\u0027 found System.Management.Automation.RemoteException Usage: codex exec [OPTIONS] [PROMPT] codex exec [OPTIONS] \u003cCOMMAND\u003e [ARGS] System.Management.Automation.RemoteExcept…",
     "results":  [
 
                 ]
