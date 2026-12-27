@@ -14,19 +14,19 @@ header{margin:4px 0 24px}header b{font-size:17px;letter-spacing:.04em}header spa
 <header><div><b>协作进度</b>　<span>公开摘要</span></div><button id="refresh">刷新</button></header>
 <section class="summary"><div class="between"><div><div class="kicker">当前阶段</div><h1 id="stage">读取中</h1><div class="middle" id="sub">正在读取最新汇总</div></div><div class="ring" id="ring"><b id="ratio">—</b></div></div><div class="small">圆环表示本轮通过两轮审查的比例。发布由负责人另行决定。</div></section>
 <section class="panel"><h2>本轮任务</h2><div id="numbers"></div><div class="total" id="history"></div></section>
-<footer><span id="health" role="status">读取中</span><span>本页仅显示阶段和数量</span></footer></main>
+<footer><span id="health" role="status">读取中</span><span>仅显示阶段与数量，读取时间不代表电脑在线</span></footer></main>
 <script>
 "use strict";
 const el=id=>document.getElementById(id);
 const states={plan:"规划中",work:"执行中",review1:"等待初审",review2:"等待终审",accept:"等待验收",attention:"需要处理"};
-const cols={draft:"待派单",queued:"待接单",running:"执行中",stalled:"进度待确认",hold:"需处理",rework:"待返工",review1:"待初审",review2:"待终审",accepted:"待验收"};
+const cols={draft:"待规划或派单",queued:"待接单",running:"执行中",stalled:"进度待确认",hold:"需处理",rework:"待返工",review1:"待初审",review2:"待终审",accepted:"待验收"};
 let loading=false,seen=false;
 function render(d){
  const keys=Object.keys(cols);
  if(!d||Object.keys(d).sort().join(",")!=="counts,history,stage"||!Object.prototype.hasOwnProperty.call(states,d.stage)||!d.counts||Object.keys(d.counts).sort().join(",")!==keys.slice().sort().join(",")||![...Object.values(d.counts),d.history].every(n=>Number.isSafeInteger(n)&&n>=0&&n<1000000))throw Error();
  const total=keys.reduce((sum,k)=>sum+d.counts[k],0), done=d.counts.accepted;
  const ratio=total?Math.round(done/total*100):0;
- el("stage").textContent=states[d.stage];el("ratio").textContent=total?ratio+"%":"—";
+ el("stage").textContent=d.stage==="work"&&!d.counts.running&&d.counts.queued?"等待接单":d.stage==="plan"&&!total?"暂无新任务":states[d.stage];el("ratio").textContent=total?ratio+"%":"—";
  el("ring").style.setProperty("--p",ratio+"%");
  el("sub").textContent="共 "+total+" 项，已过两审 "+done+" 项";
  el("numbers").replaceChildren();
@@ -35,7 +35,7 @@ function render(d){
 }
 async function load(){
  if(loading)return;loading=true;el("refresh").disabled=true;
- try{const r=await fetch("./status.json",{cache:"no-store",credentials:"omit",signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();render(await r.json());el("health").className="";el("health").textContent="本次读取 "+new Date().toLocaleTimeString("zh-CN",{hour12:false});}
+ try{const r=await fetch("./status.json",{cache:"no-store",credentials:"omit",signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();render(await r.json());el("health").className="";el("health").textContent="页面读取 "+new Date().toLocaleTimeString("zh-CN",{hour12:false});}
  catch{if(!seen){el("stage").textContent="暂时无法读取";el("sub").textContent="请稍后刷新"}el("health").className="warn";el("health").textContent=seen?"读取失败，保留上一次结果":"未获取数据";}
  finally{loading=false;el("refresh").disabled=false}
 }
