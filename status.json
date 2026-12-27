@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27 11:58",
+    "updated":  "2026-12-27 12:00",
     "project":  "Pilot Site 试验田",
     "stage":  "work",
     "members":  [
@@ -128,12 +128,12 @@
                         "note":  "报告已交，待一审"
                     },
                     {
-                        "id":  "W1",
+                        "id":  "W3",
                         "task":  "T10",
-                        "title":  "T10 Muse 派单 T10\r",
-                        "status":  "running",
-                        "progress":  15,
-                        "note":  "已执行，等报告"
+                        "title":  "T10 给 pilot-site 的 .card 加 hover 上浮 2px 过渡\r",
+                        "status":  "review1",
+                        "progress":  100,
+                        "note":  "报告已交，待一审"
                     }
                 ],
     "quota":  [
@@ -161,6 +161,7 @@
               ],
     "save":  "贵的额度只花在 2 处：开工规划 1 次 + 终审 1 次。6 个窗口各改一个文件，打杂全走免费/低价档。",
     "log":  [
+                "Muse 派 T10 给 pilot-site 的 .card 加 hover 上浮 2px 过渡 → 已执行：T10 被阻塞：任务单指定 W3，但 `cards.css` 归属 W4，按仓库铁律禁止跨窗口修改。 已写入 [T10-REPORT.md](loop/reports/T10-REPORT.md)，包含冲突证据和 `git diff --stat` 原文。未修改 CSS，未执行功能验收、提交或推送。",
                 {
                     "t":  "11:57",
                     "txt":  "巡检：共 10 单 / 回去改 0 / 待一审 2"
@@ -197,17 +198,13 @@
                 {
                     "t":  "11:23",
                     "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
-                },
-                {
-                    "t":  "11:16",
-                    "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
                 }
             ],
     "queue":  {
                   "cmd":  0,
-                  "ran":  0
+                  "ran":  1
               },
-    "lastCmd":  "",
+    "lastCmd":  "Muse 派 T10 给 pilot-site 的 .card 加 hover 上浮 2px 过渡 → 已执行：T10 被阻塞：任务单指定 W3，但 `cards.css` 归属 W4，按仓库铁律禁止跨窗口修改。 已写入 [T10-REPORT.md](loop/reports/T10-REPORT.md)，包含冲突证据和 `git diff --stat` 原文。未修改 CSS，未执行功能验收、提交或推送。",
     "results":  [
 
                 ]
