@@ -1,0 +1,182 @@
+{
+    "updated":  "2026-12-27 11:38",
+    "project":  "Pilot Site 试验田",
+    "stage":  "work",
+    "members":  [
+                    {
+                        "name":  "你",
+                        "role":  "总指挥",
+                        "status":  "等第一轮交活",
+                        "color":  "#e8dcc4",
+                        "emoji":  "🧑‍✈️",
+                        "x":  50,
+                        "y":  88,
+                        "dot":  "#7a6f5e"
+                    },
+                    {
+                        "name":  "Codex",
+                        "role":  "项目经理",
+                        "status":  "规划已交付，等二审",
+                        "color":  "#d9cdf5",
+                        "emoji":  "🧠",
+                        "x":  24,
+                        "y":  32,
+                        "dot":  "#4a90d9"
+                    },
+                    {
+                        "name":  "Muse",
+                        "role":  "监工/董秘",
+                        "status":  "待派 wave1",
+                        "color":  "#ffe08a",
+                        "emoji":  "🕵️",
+                        "x":  76,
+                        "y":  32,
+                        "dot":  "#c8912a"
+                    },
+                    {
+                        "name":  "WorkBuddy",
+                        "role":  "干活×6窗",
+                        "status":  "6 窗待开工",
+                        "color":  "#c7e6cd",
+                        "emoji":  "🐼",
+                        "x":  33,
+                        "y":  60,
+                        "dot":  "#c8912a"
+                    },
+                    {
+                        "name":  "DeepSeek",
+                        "role":  "低价引擎",
+                        "status":  "待调用",
+                        "color":  "#bcd8f2",
+                        "emoji":  "🐳",
+                        "x":  66,
+                        "y":  62,
+                        "dot":  "#a89a80"
+                    }
+                ],
+    "windows":  [
+                    {
+                        "id":  "W1",
+                        "task":  "T01",
+                        "title":  "T01 设计令牌与排版基座",
+                        "status":  "running",
+                        "progress":  15,
+                        "note":  "等报告"
+                    },
+                    {
+                        "id":  "W2",
+                        "task":  "T02",
+                        "title":  "T02 导航条与移动端折叠菜单",
+                        "status":  "running",
+                        "progress":  15,
+                        "note":  "等报告"
+                    },
+                    {
+                        "id":  "W3",
+                        "task":  "T03",
+                        "title":  "T03 首屏 Hero 版式",
+                        "status":  "running",
+                        "progress":  15,
+                        "note":  "等报告"
+                    },
+                    {
+                        "id":  "W4",
+                        "task":  "T04",
+                        "title":  "T04 产品三卡栅格",
+                        "status":  "running",
+                        "progress":  15,
+                        "note":  "等报告"
+                    },
+                    {
+                        "id":  "W5",
+                        "task":  "T05",
+                        "title":  "T05 价格表三档与选择按钮",
+                        "status":  "running",
+                        "progress":  15,
+                        "note":  "等报告"
+                    },
+                    {
+                        "id":  "W6",
+                        "task":  "T06",
+                        "title":  "T06 页脚与备案信息",
+                        "status":  "running",
+                        "progress":  15,
+                        "note":  "等报告"
+                    },
+                    {
+                        "id":  "W3",
+                        "task":  "T07",
+                        "title":  "T07 首页 Hero 加一句副标题\r",
+                        "status":  "running",
+                        "progress":  15,
+                        "note":  "等报告"
+                    }
+                ],
+    "quota":  [
+                  {
+                      "name":  "Codex（规划+终审）",
+                      "used":  1,
+                      "total":  40,
+                      "unit":  "次/周",
+                      "color":  "#7b5fbd"
+                  },
+                  {
+                      "name":  "Muse（巡检+一审）",
+                      "used":  0,
+                      "total":  100,
+                      "unit":  "%免费额度",
+                      "color":  "#4f9e63"
+                  },
+                  {
+                      "name":  "WorkBuddy（干活）",
+                      "used":  0,
+                      "total":  200,
+                      "unit":  "积分",
+                      "color":  "#3f7fc4"
+                  }
+              ],
+    "save":  "贵的额度只花在 2 处：开工规划 1 次 + 终审 1 次。6 个窗口各改一个文件，打杂全走免费/低价档。",
+    "log":  [
+                "Muse 派 T07 首页 Hero 加一句副标题 → 已建单，等执行",
+                {
+                    "t":  "11:37",
+                    "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
+                },
+                {
+                    "t":  "11:28",
+                    "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
+                },
+                {
+                    "t":  "11:28",
+                    "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
+                },
+                {
+                    "t":  "11:26",
+                    "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
+                },
+                {
+                    "t":  "11:24",
+                    "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
+                },
+                {
+                    "t":  "11:23",
+                    "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
+                },
+                {
+                    "t":  "11:16",
+                    "txt":  "巡检：共 6 单 / 回去改 0 / 待一审 0"
+                },
+                {
+                    "t":  "11:20",
+                    "txt":  "初始化：目录 / 角色卡 / PLAN / 6 张任务单 / 看板 / 监工脚本 就位（豆包预填）"
+                }
+            ],
+    "queue":  {
+                  "cmd":  0,
+                  "ran":  0
+              },
+    "lastCmd":  "",
+    "results":  [
+
+                ]
+}
