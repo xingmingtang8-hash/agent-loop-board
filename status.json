@@ -202,9 +202,9 @@
             ],
     "queue":  {
                   "cmd":  0,
-                  "ran":  1
+                  "ran":  0
               },
-    "lastCmd":  "Muse 派 T10 给 pilot-site 的 .card 加 hover 上浮 2px 过渡 → 已执行：T10 被阻塞：任务单指定 W3，但 `cards.css` 归属 W4，按仓库铁律禁止跨窗口修改。 已写入 [T10-REPORT.md](loop/reports/T10-REPORT.md)，包含冲突证据和 `git diff --stat` 原文。未修改 CSS，未执行功能验收、提交或推送。",
+    "lastCmd":  "",
     "results":  [
 
                 ]
